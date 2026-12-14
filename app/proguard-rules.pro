@@ -1,0 +1,3 @@
+-keep class org.opencv.** { *; }
+-dontwarn org.opencv.**
+-dontwarn com.google.mlkit.vision.text.**
